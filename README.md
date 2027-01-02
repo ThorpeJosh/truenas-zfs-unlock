@@ -31,7 +31,7 @@ To protect the data on your drives from unauthorised access during transportatio
 
 This image uses the [semver](https://semver.org/) format for releases.
 
-**Note:** This tool uses the TrueNAS JSON-RPC 2.0 over WebSocket API (`/api/current` and `/websocket`), replacing the legacy REST API that was deprecated in TrueNAS 25.04 and scheduled for removal in 26.04. When running `unlock.py` outside Docker, Python 3 and `websockets>=14` are required.
+**Note:** This tool uses the TrueNAS JSON-RPC 2.0 over WebSocket API (`/api/current` and `/websocket`), replacing the legacy REST API that was deprecated in TrueNAS 25.04 and scheduled for removal in 26.04. When running `unlock.py` outside Docker, Python 3.14+ and `websockets>=14` are required.
 
 **Avoid using the `latest` tag in production environments. Lock the tag to a specific version.**
 
